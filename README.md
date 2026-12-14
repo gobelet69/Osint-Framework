@@ -63,6 +63,8 @@ A curated, up-to-date collection of tools and resources for Open Source Intellig
 - [DeHashed **(NEW)**](https://www.dehashed.com/) - Breach intelligence search for account attribution and exposure checks.
 - [Hunter](https://hunter.io/) - Domain-based email discovery and verification.
 - [Epieos](https://epieos.com/) - Email/identifier-to-account pivoting.
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform.
+  Some username searches work without an account; full access requires an approved professional account (18+), and premium data is paid.
 - [theHarvester **(NEW)**](https://github.com/laramies/theHarvester) - Email, subdomain, and OSINT source aggregation.
 - [Maltego](https://www.maltego.com/) - Graph link analysis and investigative pivoting.
 - [SpiderFoot **(NEW)**](https://github.com/smicallef/spiderfoot) - Automated reconnaissance and enrichment.
